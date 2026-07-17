@@ -1,3 +1,5 @@
+import pickle
+from pathlib import Path
 import logging
 from typing import List
 
@@ -55,7 +57,55 @@ class FAISSVectorStore:
             f"Indexed {len(chunks)} chunks successfully."
         )
 
-        # Implement semantic search with FAISS
+    def save_index(
+        self,
+        index_path: str,
+        chunks_path: str
+    ) -> None:
+
+        # Save the FAISS index and chunk metadata to disk.
+
+        if self.index is None:
+            raise ValueError("No FAISS index to save.")
+
+        faiss.write_index(
+            self.index,
+            index_path
+        )
+
+        with open(chunks_path, "wb") as file:
+            pickle.dump(
+                self.chunks,
+                file
+            )
+
+        logger.info(
+            f"Saved FAISS index to {index_path}"
+        )
+
+    def load_index(
+        self,
+        index_path: str,
+        chunks_path: str
+    ) -> None:
+
+        if not Path(index_path).exists():
+            raise FileNotFoundError(index_path)
+
+        if not Path(chunks_path).exists():
+            raise FileNotFoundError(chunks_path)
+
+        self.index = faiss.read_index(
+            index_path
+        )
+
+        with open(chunks_path, "rb") as file:
+        self.chunks = pickle.load(file)
+
+    logger.info(
+        f"Loaded {len(self.chunks)} chunks."
+    )
+# Implement semantic search with FAISS
 
     def search(
         self,

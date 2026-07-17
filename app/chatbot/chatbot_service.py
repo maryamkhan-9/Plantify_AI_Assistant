@@ -46,4 +46,8 @@ class ChatbotService:
             chunks=chunks
         )
 
-        return self.llm.generate_response(prompt)
+        answer = self.llm.generate_response(prompt)
+
+        logger.info("Response generated successfully.")
+
+        return answer
