@@ -1,0 +1,20 @@
+# Environment
+.env
+
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Vector database
+storage/
+
+# Generated vector database
+data/processed/
+
+
+.vscode/
+*.log

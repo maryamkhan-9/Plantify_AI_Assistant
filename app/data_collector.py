@@ -1,71 +1,161 @@
 import json
+import logging
+import time
+
 import requests
+
 from app.config import (
     PERENUAL_API_KEY,
     PERENUAL_BASE_URL,
-    PLANTS_FILE
+    PERENUAL_TOTAL_PAGES,
+    PLANTS_FILE,
 )
 
-ROOT_DIR =
-DATA_DIR =
-PLANTS_FILE =
+logging.basicConfig(level=logging.INFO)
+logger = logging.getLogger(__name__)
 
 
-def load_api_key()
+class DataCollector:
 
+    # Downloads plant data from the Perenual APIand stores it locally as JSON.
 
-pass
+    def __init__(self):
+        self.api_key = PERENUAL_API_KEY
+        self.base_url = f"{PERENUAL_BASE_URL}/species-list"
 
+    def data_exists(self) -> bool:
+        if not PLANTS_FILE.exists():
+            return False
 
-def data_exists()
+        if PLANTS_FILE.stat().st_size == 0:
+            return False
 
+        try:
+            with open(PLANTS_FILE, "r", encoding="utf-8") as file:
+                data = json.load(file)
 
-return PLANTS_FILE.exists()
+            return "data" in data and len(data["data"]) > 0
 
+        except Exception:
+            return False
 
-def fetch_plant() -> dict:
+    def fetch_page(self, page: int) -> dict:
 
+        # Fetch a single page of plant data.
 
-url = f"{PERENUAL_BASE_URL}/species-care-guide-list"
+        params = {
+            "key": self.api_key,
+            "page": page
+        }
 
-params = {
-    "key": PERENUAL_API_KEY,
-    "page": 1
-}
+        try:
+            response = requests.get(
+                self.base_url,
+                params=params,
+                timeout=30
+            )
 
-response = requests.get(url, params=params)
+            response.raise_for_status()
 
-response.raise_for_status()
+            logger.info(f"Fetched page {page}")
 
-return response.json()
+            return response.json()
 
+        except requests.exceptions.RequestException as e:
+            logger.error(f"Failed to fetch page {page}: {e}")
+            raise
 
-def save_json(data)
+    def collect_species(self, total_pages: int = PERENUAL_TOTAL_PAGES) -> dict:
 
+        # Download multiple pages of plant data.
 
-PLANTS_FILE.parent.mkdir(parents=True, exist_ok=True)
+        all_plants = []
 
-with open(PLANTS_FILE, "w", encoding="utf-8") as file:
-    json.dump(data, file, indent=4)
+        logger.info("Starting plant data collection...")
 
+        for page in range(1, total_pages + 1):
 
-def load_json():
-    with open(PLANTS_FILE, "r", encoding="utf-8") as file:
-        return json.load(file)
+            page_data = self.fetch_page(page)
+
+            plants = page_data.get("data", [])
+
+            if not plants:
+                logger.warning(f"No plant data found on page {page}.")
+                break
+
+            all_plants.extend(plants)
+
+            logger.info(
+                f"Collected {len(all_plants)} plants so far."
+            )
+
+            # Respect API rate limits
+            time.sleep(0.5)
+
+        logger.info(
+            f"Finished collecting {len(all_plants)} plants."
+        )
+
+        return {
+            "data": all_plants
+        }
+
+    def save_json(self, data: dict) -> None:
+
+        # Save the downloaded dataset.
+
+        PLANTS_FILE.parent.mkdir(
+            parents=True,
+            exist_ok=True
+        )
+
+        with open(
+            PLANTS_FILE,
+            "w",
+            encoding="utf-8"
+        ) as file:
+            json.dump(
+                data,
+                file,
+                indent=4,
+                ensure_ascii=False
+            )
+
+        logger.info(f"Dataset saved to {PLANTS_FILE}")
+
+    def load_json(self) -> dict:
+
+        # Load the local dataset.
+
+        with open(
+            PLANTS_FILE,
+            "r",
+            encoding="utf-8"
+        ) as file:
+            return json.load(file)
 
 
 def main():
 
-    if data_exists():
-        print("Loading local plant data...")
-        data = load_json()
+    collector = DataCollector()
+
+    if collector.data_exists():
+
+        logger.info("Loading existing dataset...")
+
+        data = collector.load_json()
 
     else:
-        print("Downloading plant data...")
-        data = fetch_plants()
-        save_json(data)
 
-    print(f"Loaded {len(data['data'])} plants.")
+        logger.info("Downloading plant dataset...")
+
+        data = collector.collect_species()
+
+        collector.save_json(data)
+
+    logger.info(
+        f"Dataset contains {len(data['data'])} plants."
+    )
 
 
 if __name__ == "__main__":

@@ -1,48 +1,78 @@
 import logging
 from typing import List
 
-from google import genai
+from sentence_transformers import SentenceTransformer
 
-from app.config import GEMINI_API_KEY
 from app.models.chunk import Chunk
 
 
-logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
 
 class EmbeddingGenerator:
+    """
+    Generates vector embeddings using Sentence Transformers.
+    """
 
-    # Generates vector embeddings for text chunks using Gemini.
+    def __init__(
+        self,
+        model_name: str = "BAAI/bge-small-en-v1.5"
+    ):
+        logger.info(f"Loading embedding model: {model_name}")
 
-    def __init__(self):
-        self.client = genai.Client(api_key=GEMINI_API_KEY)
+        self.model = SentenceTransformer(model_name)
 
-    def generate(self, chunks: List[Chunk]) -> List[Chunk]:
+        logger.info("Embedding model loaded successfully.")
 
-        # Generate embeddings for a list of chunks.
+    def generate(
+        self,
+        chunks: List[Chunk]
+    ) -> List[Chunk]:
+        """
+        Generate embeddings for document chunks.
+        """
 
         if not chunks:
             logger.warning("No chunks received for embedding.")
             return []
 
-        texts = [chunk.text for chunk in chunks]
+        logger.info(
+            f"Generating embeddings for {len(chunks)} chunks..."
+        )
 
-        try:
-            logger.info(f"Generating embeddings for {len(chunks)} chunks...")
+        texts = [
+            chunk.text
+            for chunk in chunks
+        ]
 
-            result = self.client.models.embed_content(
-                model="gemini-embedding-001",
-                contents=texts
-            )
+        embeddings = self.model.encode(
+            texts,
+            batch_size=32,
+            show_progress_bar=True,
+            convert_to_numpy=True,
+            normalize_embeddings=True
+        )
 
-            for chunk, embedding in zip(chunks, result.embeddings):
-                chunk.embedding = embedding.values
+        for chunk, embedding in zip(chunks, embeddings):
+            chunk.embedding = embedding.tolist()
 
-            logger.info("Embeddings generated successfully.")
+        logger.info("Embeddings generated successfully.")
 
-            return chunks
+        return chunks
 
-        except Exception as e:
-            logger.error(f"Embedding generation failed: {e}")
-            raise
+    def generate_query_embedding(
+        self,
+        query: str
+    ) -> List[float]:
+        """
+        Generate an embedding for a user query.
+        """
+
+        logger.info("Generating query embedding...")
+
+        embedding = self.model.encode(
+            query,
+            normalize_embeddings=True
+        )
+
+        return embedding.tolist()

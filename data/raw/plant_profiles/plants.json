@@ -1,0 +1,951 @@
+{
+  "data": [
+    {
+      "common_name": "Snake Plant",
+      "scientific_name": [
+        "Sansevieria trifasciata"
+      ],
+      "family": "Asparagaceae",
+      "cycle": "Perennial",
+      "watering": "Minimum",
+      "sunlight": [
+        "part_shade",
+        "full_shade"
+      ],
+      "indoor": true,
+      "care_level": "Easy",
+      "flowers": false,
+      "drought_tolerant": true,
+      "poisonous_to_pets": true,
+      "description": "Tolerates low light and irregular watering. Water only every 2-3 weeks, letting soil dry out fully — overwatering causing root rot is the most common cause of death. Mildly toxic to cats and dogs if chewed.",
+      "id": 1,
+      "other_name": [],
+      "flowering_season": null,
+      "edible": false,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Pothos",
+      "scientific_name": [
+        "Epipremnum aureum"
+      ],
+      "other_name": [
+        "Devil's Ivy"
+      ],
+      "family": "Araceae",
+      "cycle": "Perennial",
+      "watering": "Average",
+      "sunlight": [
+        "part_shade",
+        "full_shade"
+      ],
+      "indoor": true,
+      "care_level": "Easy",
+      "flowers": false,
+      "drought_tolerant": true,
+      "poisonous_to_pets": true,
+      "description": "Very forgiving, adapts to low to bright indirect light. Water when the top inch of soil is dry. Yellow leaves usually signal overwatering; brown crispy leaves signal underwatering or too much direct sun. Toxic to cats and dogs.",
+      "id": 2,
+      "flowering_season": null,
+      "edible": false,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "ZZ Plant",
+      "scientific_name": [
+        "Zamioculcas zamiifolia"
+      ],
+      "family": "Araceae",
+      "cycle": "Perennial",
+      "watering": "Minimum",
+      "sunlight": [
+        "part_shade",
+        "full_shade"
+      ],
+      "indoor": true,
+      "care_level": "Easy",
+      "flowers": false,
+      "drought_tolerant": true,
+      "poisonous_to_pets": true,
+      "description": "Extremely low-maintenance, thrives in low light and neglect. Water only every 2-3 weeks. Yellowing stems almost always mean overwatering. Toxic if ingested by pets or humans.",
+      "id": 3,
+      "other_name": [],
+      "flowering_season": null,
+      "edible": false,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Spider Plant",
+      "scientific_name": [
+        "Chlorophytum comosum"
+      ],
+      "family": "Asparagaceae",
+      "cycle": "Perennial",
+      "watering": "Average",
+      "sunlight": [
+        "part_shade",
+        "full_sun"
+      ],
+      "indoor": true,
+      "care_level": "Easy",
+      "flowers": true,
+      "flowering_season": "Spring, Summer",
+      "drought_tolerant": true,
+      "poisonous_to_pets": false,
+      "description": "Pet-safe and beginner-friendly. Prefers bright indirect light and weekly watering, allowing soil to dry slightly between. Brown leaf tips usually mean tap water fluoride/chlorine sensitivity or dry air — try filtered water.",
+      "id": 4,
+      "other_name": [],
+      "edible": false,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Peace Lily",
+      "scientific_name": [
+        "Spathiphyllum wallisii"
+      ],
+      "family": "Araceae",
+      "cycle": "Perennial",
+      "watering": "Average",
+      "sunlight": [
+        "part_shade",
+        "full_shade"
+      ],
+      "indoor": true,
+      "care_level": "Moderate",
+      "flowers": true,
+      "flowering_season": "Spring, Summer",
+      "drought_tolerant": false,
+      "poisonous_to_pets": true,
+      "description": "Grows well in low light and is a good flowering indoor plant. Water when the plant droops slightly or the topsoil is dry; it recovers quickly once watered. Toxic to cats and dogs.",
+      "id": 5,
+      "other_name": [],
+      "edible": false,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Monstera Deliciosa",
+      "scientific_name": [
+        "Monstera deliciosa"
+      ],
+      "other_name": [
+        "Swiss Cheese Plant"
+      ],
+      "family": "Araceae",
+      "cycle": "Perennial",
+      "watering": "Average",
+      "sunlight": [
+        "part_shade",
+        "full_sun"
+      ],
+      "indoor": true,
+      "care_level": "Moderate",
+      "flowers": false,
+      "drought_tolerant": false,
+      "poisonous_to_pets": true,
+      "description": "Needs bright indirect light for its signature split leaves. Water when the top 2 inches of soil are dry, roughly weekly. Benefits from a moss pole for climbing support as it matures. Toxic to pets.",
+      "id": 6,
+      "flowering_season": null,
+      "edible": false,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Philodendron",
+      "scientific_name": [
+        "Philodendron hederaceum"
+      ],
+      "family": "Araceae",
+      "cycle": "Perennial",
+      "watering": "Average",
+      "sunlight": [
+        "part_shade",
+        "full_shade"
+      ],
+      "indoor": true,
+      "care_level": "Easy",
+      "flowers": false,
+      "drought_tolerant": true,
+      "poisonous_to_pets": true,
+      "description": "Tolerant of low light and easy to grow, a good trailing houseplant. Water when the top inch of soil is dry. Yellow lower leaves are normal as the plant sheds old growth; widespread yellowing means overwatering.",
+      "id": 7,
+      "other_name": [],
+      "flowering_season": null,
+      "edible": false,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Rubber Plant",
+      "scientific_name": [
+        "Ficus elastica"
+      ],
+      "family": "Moraceae",
+      "cycle": "Perennial",
+      "watering": "Average",
+      "sunlight": [
+        "part_shade",
+        "full_sun"
+      ],
+      "indoor": true,
+      "care_level": "Easy",
+      "flowers": false,
+      "drought_tolerant": true,
+      "poisonous_to_pets": true,
+      "description": "Prefers bright indirect light; leaves will drop in low light over time. Water when the top inch of soil is dry, roughly weekly. Wipe leaves occasionally to keep them dust-free and photosynthesizing well.",
+      "id": 8,
+      "other_name": [],
+      "flowering_season": null,
+      "edible": false,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Boston Fern",
+      "scientific_name": [
+        "Nephrolepis exaltata"
+      ],
+      "family": "Nephrolepidaceae",
+      "cycle": "Perennial",
+      "watering": "Frequent",
+      "sunlight": [
+        "part_shade",
+        "full_shade"
+      ],
+      "indoor": true,
+      "care_level": "Moderate",
+      "flowers": false,
+      "drought_tolerant": false,
+      "poisonous_to_pets": false,
+      "description": "Pet-safe but needs consistently moist soil and high humidity — mist regularly or use a pebble tray. Crispy fronds mean the air is too dry, not necessarily underwatered.",
+      "id": 9,
+      "other_name": [],
+      "flowering_season": null,
+      "edible": false,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Aloe Vera",
+      "scientific_name": [
+        "Aloe barbadensis miller"
+      ],
+      "family": "Asphodelaceae",
+      "cycle": "Perennial",
+      "watering": "Minimum",
+      "sunlight": [
+        "full_sun",
+        "part_shade"
+      ],
+      "indoor": true,
+      "care_level": "Easy",
+      "flowers": true,
+      "flowering_season": "Summer",
+      "drought_tolerant": true,
+      "poisonous_to_pets": true,
+      "description": "A succulent that needs bright light and infrequent deep watering, roughly every 2-3 weeks, letting soil dry out fully. Mushy, translucent leaves at the base signal overwatering and root rot.",
+      "id": 10,
+      "other_name": [],
+      "edible": false,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Jade Plant",
+      "scientific_name": [
+        "Crassula ovata"
+      ],
+      "family": "Crassulaceae",
+      "cycle": "Perennial",
+      "watering": "Minimum",
+      "sunlight": [
+        "full_sun",
+        "part_shade"
+      ],
+      "indoor": true,
+      "care_level": "Easy",
+      "flowers": true,
+      "flowering_season": "Winter",
+      "drought_tolerant": true,
+      "poisonous_to_pets": true,
+      "description": "A hardy succulent needing bright light and watering only when soil is fully dry, about every 2-3 weeks. Wrinkled leaves mean it's thirsty; soft, translucent leaves mean it's been overwatered.",
+      "id": 11,
+      "other_name": [],
+      "edible": false,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Echeveria",
+      "scientific_name": [
+        "Echeveria elegans"
+      ],
+      "family": "Crassulaceae",
+      "cycle": "Perennial",
+      "watering": "Minimum",
+      "sunlight": [
+        "full_sun"
+      ],
+      "indoor": true,
+      "care_level": "Easy",
+      "flowers": true,
+      "flowering_season": "Spring",
+      "drought_tolerant": true,
+      "poisonous_to_pets": false,
+      "description": "Needs bright direct light for tight, colorful rosettes — without enough light it stretches and grows 'leggy'. Water deeply but infrequently, letting soil dry completely between waterings.",
+      "id": 12,
+      "other_name": [],
+      "edible": false,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Haworthia",
+      "scientific_name": [
+        "Haworthia fasciata"
+      ],
+      "other_name": [
+        "Zebra Plant"
+      ],
+      "family": "Asphodelaceae",
+      "cycle": "Perennial",
+      "watering": "Minimum",
+      "sunlight": [
+        "part_shade"
+      ],
+      "indoor": true,
+      "care_level": "Easy",
+      "flowers": true,
+      "flowering_season": "Summer",
+      "drought_tolerant": true,
+      "poisonous_to_pets": false,
+      "description": "A small pet-safe succulent that prefers bright indirect light rather than direct sun, which can scorch it. Water only when soil is completely dry, roughly every 2-3 weeks.",
+      "id": 13,
+      "edible": false,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "African Violet",
+      "scientific_name": [
+        "Saintpaulia ionantha"
+      ],
+      "family": "Gesneriaceae",
+      "cycle": "Perennial",
+      "watering": "Average",
+      "sunlight": [
+        "part_shade"
+      ],
+      "indoor": true,
+      "care_level": "Moderate",
+      "flowers": true,
+      "flowering_season": "Year-round with enough light",
+      "drought_tolerant": false,
+      "poisonous_to_pets": false,
+      "description": "A pet-safe flowering houseplant. Prefers bright indirect light and consistently moist (not soggy) soil; water from the bottom to avoid wetting the fuzzy leaves, which can cause spotting.",
+      "id": 14,
+      "other_name": [],
+      "edible": false,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Orchid (Phalaenopsis)",
+      "scientific_name": [
+        "Phalaenopsis"
+      ],
+      "family": "Orchidaceae",
+      "cycle": "Perennial",
+      "watering": "Average",
+      "sunlight": [
+        "part_shade"
+      ],
+      "indoor": true,
+      "care_level": "Moderate",
+      "flowers": true,
+      "flowering_season": "Varies, often blooms for months",
+      "drought_tolerant": false,
+      "poisonous_to_pets": false,
+      "description": "Grows in bark or moss, not soil — water by soaking roots weekly then letting them dry, never leave standing water. Bright indirect light encourages reblooming; low light stops flowering but won't kill the plant.",
+      "id": 15,
+      "other_name": [],
+      "edible": false,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Hibiscus",
+      "scientific_name": [
+        "Hibiscus rosa-sinensis"
+      ],
+      "family": "Malvaceae",
+      "cycle": "Perennial",
+      "watering": "Average",
+      "sunlight": [
+        "full_sun"
+      ],
+      "indoor": false,
+      "care_level": "Moderate",
+      "flowers": true,
+      "flowering_season": "Summer, Fall",
+      "drought_tolerant": false,
+      "poisonous_to_pets": false,
+      "description": "A showy flowering shrub needing at least 6 hours of direct sun to bloom well. Keep soil consistently moist; dropped buds are usually caused by inconsistent watering or a sudden move/temperature change.",
+      "id": 16,
+      "other_name": [],
+      "edible": false,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Rose",
+      "scientific_name": [
+        "Rosa"
+      ],
+      "family": "Rosaceae",
+      "cycle": "Perennial",
+      "watering": "Average",
+      "sunlight": [
+        "full_sun"
+      ],
+      "indoor": false,
+      "care_level": "Moderate",
+      "flowers": true,
+      "flowering_season": "Spring, Summer, Fall",
+      "drought_tolerant": false,
+      "poisonous_to_pets": false,
+      "description": "Needs 6+ hours of direct sun and deep watering at the base 2-3 times a week, avoiding wetting the leaves to prevent black spot fungus. Prune spent blooms to encourage more flowering.",
+      "id": 17,
+      "other_name": [],
+      "edible": false,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Marigold",
+      "scientific_name": [
+        "Tagetes"
+      ],
+      "family": "Asteraceae",
+      "cycle": "Annual",
+      "watering": "Average",
+      "sunlight": [
+        "full_sun"
+      ],
+      "indoor": false,
+      "care_level": "Easy",
+      "flowers": true,
+      "flowering_season": "Summer through Fall",
+      "drought_tolerant": true,
+      "poisonous_to_pets": false,
+      "description": "A hardy, easy flowering annual for beginners. Needs full sun and moderate watering; very drought-tolerant once established. Deadheading spent flowers encourages continuous blooming.",
+      "id": 18,
+      "other_name": [],
+      "edible": false,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Petunia",
+      "scientific_name": [
+        "Petunia"
+      ],
+      "family": "Solanaceae",
+      "cycle": "Annual",
+      "watering": "Average",
+      "sunlight": [
+        "full_sun"
+      ],
+      "indoor": false,
+      "care_level": "Easy",
+      "flowers": true,
+      "flowering_season": "Spring through Fall",
+      "drought_tolerant": false,
+      "poisonous_to_pets": false,
+      "description": "A popular flowering bedding plant needing full sun and regular watering, especially in containers, which dry out fast. Pinch back leggy growth mid-season to keep it bushy and blooming.",
+      "id": 19,
+      "other_name": [],
+      "edible": false,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Geranium",
+      "scientific_name": [
+        "Pelargonium"
+      ],
+      "family": "Geraniaceae",
+      "cycle": "Perennial",
+      "watering": "Average",
+      "sunlight": [
+        "full_sun",
+        "part_shade"
+      ],
+      "indoor": true,
+      "care_level": "Easy",
+      "flowers": true,
+      "flowering_season": "Spring through Fall",
+      "drought_tolerant": true,
+      "poisonous_to_pets": true,
+      "description": "Blooms best with at least 4-6 hours of sun. Let soil dry slightly between waterings — geraniums dislike wet feet more than dry ones. Toxic to cats and dogs.",
+      "id": 20,
+      "other_name": [],
+      "edible": false,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Anthurium",
+      "scientific_name": [
+        "Anthurium andraeanum"
+      ],
+      "other_name": [
+        "Flamingo Flower"
+      ],
+      "family": "Araceae",
+      "cycle": "Perennial",
+      "watering": "Average",
+      "sunlight": [
+        "part_shade"
+      ],
+      "indoor": true,
+      "care_level": "Moderate",
+      "flowers": true,
+      "flowering_season": "Year-round with enough light",
+      "drought_tolerant": false,
+      "poisonous_to_pets": true,
+      "description": "A long-blooming flowering houseplant. Prefers bright indirect light and watering when the top inch of soil is dry; likes humidity. Toxic to pets and mildly irritating to humans if chewed.",
+      "id": 21,
+      "edible": false,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Begonia",
+      "scientific_name": [
+        "Begonia"
+      ],
+      "family": "Begoniaceae",
+      "cycle": "Perennial",
+      "watering": "Average",
+      "sunlight": [
+        "part_shade"
+      ],
+      "indoor": true,
+      "care_level": "Moderate",
+      "flowers": true,
+      "flowering_season": "Spring through Fall",
+      "drought_tolerant": false,
+      "poisonous_to_pets": true,
+      "description": "Prefers bright indirect light and evenly moist soil; avoid getting water on the leaves to prevent powdery mildew. Toxic to pets, most concentrated in the tubers/roots.",
+      "id": 22,
+      "other_name": [],
+      "edible": false,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Basil",
+      "scientific_name": [
+        "Ocimum basilicum"
+      ],
+      "family": "Lamiaceae",
+      "cycle": "Annual",
+      "watering": "Average",
+      "sunlight": [
+        "full_sun"
+      ],
+      "indoor": true,
+      "care_level": "Easy",
+      "flowers": true,
+      "drought_tolerant": false,
+      "poisonous_to_pets": false,
+      "edible": true,
+      "description": "Needs 6+ hours of sun (or a bright windowsill) and consistently moist soil. Pinch off flower buds to keep leaves tasty and the plant productive longer. Downy mildew can appear in humid, poorly-ventilated conditions.",
+      "id": 23,
+      "other_name": [],
+      "flowering_season": null,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Mint",
+      "scientific_name": [
+        "Mentha"
+      ],
+      "family": "Lamiaceae",
+      "cycle": "Perennial",
+      "watering": "Frequent",
+      "sunlight": [
+        "part_shade",
+        "full_sun"
+      ],
+      "indoor": true,
+      "care_level": "Easy",
+      "flowers": true,
+      "drought_tolerant": false,
+      "poisonous_to_pets": false,
+      "edible": true,
+      "description": "Very vigorous and spreads aggressively — best grown in a container to stop it taking over a garden bed. Likes consistently moist soil and tolerates partial shade well.",
+      "id": 24,
+      "other_name": [],
+      "flowering_season": null,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Rosemary",
+      "scientific_name": [
+        "Salvia rosmarinus"
+      ],
+      "family": "Lamiaceae",
+      "cycle": "Perennial",
+      "watering": "Minimum",
+      "sunlight": [
+        "full_sun"
+      ],
+      "indoor": true,
+      "care_level": "Moderate",
+      "flowers": true,
+      "drought_tolerant": true,
+      "poisonous_to_pets": false,
+      "edible": true,
+      "description": "A Mediterranean herb that prefers dry conditions and full sun; overwatering (not underwatering) is what usually kills it. Let soil dry out between waterings and ensure excellent drainage.",
+      "id": 25,
+      "other_name": [],
+      "flowering_season": null,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Thyme",
+      "scientific_name": [
+        "Thymus vulgaris"
+      ],
+      "family": "Lamiaceae",
+      "cycle": "Perennial",
+      "watering": "Minimum",
+      "sunlight": [
+        "full_sun"
+      ],
+      "indoor": true,
+      "care_level": "Easy",
+      "flowers": true,
+      "drought_tolerant": true,
+      "poisonous_to_pets": false,
+      "edible": true,
+      "description": "Drought-tolerant and prefers dry, well-draining soil and full sun. Water only when soil is dry to the touch; too much water causes root rot and weak, floppy stems.",
+      "id": 26,
+      "other_name": [],
+      "flowering_season": null,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Tomato",
+      "scientific_name": [
+        "Solanum lycopersicum"
+      ],
+      "family": "Solanaceae",
+      "cycle": "Annual",
+      "watering": "Frequent",
+      "sunlight": [
+        "full_sun"
+      ],
+      "indoor": false,
+      "care_level": "Moderate",
+      "flowers": true,
+      "flowering_season": "Summer",
+      "drought_tolerant": false,
+      "poisonous_to_pets": true,
+      "edible": true,
+      "description": "Needs 6-8 hours of direct sun and deep, consistent watering 2-3 times a week. Blossom end rot (dark leathery patch on fruit) comes from calcium deficiency or irregular watering, not a disease.",
+      "id": 27,
+      "other_name": [],
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Chili Pepper",
+      "scientific_name": [
+        "Capsicum annuum"
+      ],
+      "family": "Solanaceae",
+      "cycle": "Annual",
+      "watering": "Average",
+      "sunlight": [
+        "full_sun"
+      ],
+      "indoor": true,
+      "care_level": "Moderate",
+      "flowers": true,
+      "flowering_season": "Summer",
+      "drought_tolerant": true,
+      "poisonous_to_pets": false,
+      "edible": true,
+      "description": "Needs full sun (6+ hours) and consistent watering while fruiting, but tolerates brief dry spells well. Dropped flowers are often caused by temperature stress or insufficient pollination.",
+      "id": 28,
+      "other_name": [],
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Lettuce",
+      "scientific_name": [
+        "Lactuca sativa"
+      ],
+      "family": "Asteraceae",
+      "cycle": "Annual",
+      "watering": "Frequent",
+      "sunlight": [
+        "part_shade",
+        "full_sun"
+      ],
+      "indoor": true,
+      "care_level": "Easy",
+      "flowers": false,
+      "drought_tolerant": false,
+      "poisonous_to_pets": false,
+      "edible": true,
+      "description": "A fast, easy crop for beginners. Needs consistently moist soil and prefers cooler temperatures — bolts (turns bitter and flowers) quickly in hot weather, so partial shade helps in summer.",
+      "id": 29,
+      "other_name": [],
+      "flowering_season": null,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Sunflower",
+      "scientific_name": [
+        "Helianthus annuus"
+      ],
+      "family": "Asteraceae",
+      "cycle": "Annual",
+      "watering": "Average",
+      "sunlight": [
+        "full_sun"
+      ],
+      "indoor": false,
+      "care_level": "Easy",
+      "flowers": true,
+      "flowering_season": "Summer",
+      "drought_tolerant": true,
+      "poisonous_to_pets": false,
+      "description": "Needs full sun and deep infrequent watering to encourage strong roots. Tall varieties may need staking. Very easy for beginners and pollinator-friendly.",
+      "id": 30,
+      "other_name": [],
+      "edible": false,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Lavender",
+      "scientific_name": [
+        "Lavandula"
+      ],
+      "family": "Lamiaceae",
+      "cycle": "Perennial",
+      "watering": "Minimum",
+      "sunlight": [
+        "full_sun"
+      ],
+      "indoor": false,
+      "care_level": "Moderate",
+      "flowers": true,
+      "flowering_season": "Summer",
+      "drought_tolerant": true,
+      "poisonous_to_pets": false,
+      "description": "Thrives in poor, dry, well-draining soil and full sun — rich soil and overwatering are its main enemies. Water only when soil is dry; prune after flowering to keep it compact.",
+      "id": 31,
+      "other_name": [],
+      "edible": false,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Hydrangea",
+      "scientific_name": [
+        "Hydrangea macrophylla"
+      ],
+      "family": "Hydrangeaceae",
+      "cycle": "Perennial",
+      "watering": "Frequent",
+      "sunlight": [
+        "part_shade"
+      ],
+      "indoor": false,
+      "care_level": "Moderate",
+      "flowers": true,
+      "flowering_season": "Summer",
+      "drought_tolerant": false,
+      "poisonous_to_pets": true,
+      "description": "Needs consistently moist soil and prefers morning sun with afternoon shade in hot climates — wilts quickly when dry but usually recovers with watering. Toxic to pets if eaten.",
+      "id": 32,
+      "other_name": [],
+      "edible": false,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Tulip",
+      "scientific_name": [
+        "Tulipa"
+      ],
+      "family": "Liliaceae",
+      "cycle": "Perennial (grown from bulb)",
+      "watering": "Average",
+      "sunlight": [
+        "full_sun"
+      ],
+      "indoor": false,
+      "care_level": "Easy",
+      "flowers": true,
+      "flowering_season": "Spring",
+      "drought_tolerant": false,
+      "poisonous_to_pets": true,
+      "description": "Grown from bulbs planted in fall for spring blooms; needs full sun and well-draining soil. Water at planting and during active growth, but bulbs rot easily in soggy soil. Toxic to pets.",
+      "id": 33,
+      "other_name": [],
+      "edible": false,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Cast Iron Plant",
+      "scientific_name": [
+        "Aspidistra elatior"
+      ],
+      "family": "Asparagaceae",
+      "cycle": "Perennial",
+      "watering": "Minimum",
+      "sunlight": [
+        "full_shade",
+        "part_shade"
+      ],
+      "indoor": true,
+      "care_level": "Easy",
+      "flowers": false,
+      "drought_tolerant": true,
+      "poisonous_to_pets": false,
+      "description": "Extremely tolerant of low light and neglect, ideal for dim rooms. Water only when soil is dry, roughly every 2-3 weeks. Pet-safe and very hard to kill.",
+      "id": 34,
+      "other_name": [],
+      "flowering_season": null,
+      "edible": false,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Calathea",
+      "scientific_name": [
+        "Calathea"
+      ],
+      "family": "Marantaceae",
+      "cycle": "Perennial",
+      "watering": "Average",
+      "sunlight": [
+        "part_shade",
+        "full_shade"
+      ],
+      "indoor": true,
+      "care_level": "Moderate",
+      "flowers": false,
+      "drought_tolerant": false,
+      "poisonous_to_pets": false,
+      "description": "Pet-safe but fussy — needs high humidity, indirect light, and consistently moist soil (ideally filtered water). Curling leaves signal low humidity or underwatering; leaf edges browning often mean tap water sensitivity.",
+      "id": 35,
+      "other_name": [],
+      "flowering_season": null,
+      "edible": false,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Money Plant (Pilea)",
+      "scientific_name": [
+        "Pilea peperomioides"
+      ],
+      "family": "Urticaceae",
+      "cycle": "Perennial",
+      "watering": "Average",
+      "sunlight": [
+        "part_shade"
+      ],
+      "indoor": true,
+      "care_level": "Easy",
+      "flowers": false,
+      "drought_tolerant": true,
+      "poisonous_to_pets": false,
+      "description": "Pet-safe and easy — bright indirect light and watering when the top inch of soil is dry. Rotate the pot occasionally since it grows toward light and can lean.",
+      "id": 36,
+      "other_name": [],
+      "flowering_season": null,
+      "edible": false,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Cactus (generic)",
+      "scientific_name": [
+        "Cactaceae"
+      ],
+      "family": "Cactaceae",
+      "cycle": "Perennial",
+      "watering": "Minimum",
+      "sunlight": [
+        "full_sun"
+      ],
+      "indoor": true,
+      "care_level": "Easy",
+      "flowers": true,
+      "drought_tolerant": true,
+      "poisonous_to_pets": false,
+      "description": "Needs bright direct light and infrequent deep watering — roughly once a month, less in winter. Shriveling means underwatered; soft, discolored patches mean overwatered or rotting.",
+      "id": 37,
+      "other_name": [],
+      "flowering_season": null,
+      "edible": false,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Chinese Evergreen",
+      "scientific_name": [
+        "Aglaonema"
+      ],
+      "family": "Araceae",
+      "cycle": "Perennial",
+      "watering": "Average",
+      "sunlight": [
+        "part_shade",
+        "full_shade"
+      ],
+      "indoor": true,
+      "care_level": "Easy",
+      "flowers": false,
+      "drought_tolerant": true,
+      "poisonous_to_pets": true,
+      "description": "Tolerates low light very well and is forgiving of irregular watering. Water when the top inch of soil is dry. Toxic to pets if chewed.",
+      "id": 38,
+      "other_name": [],
+      "flowering_season": null,
+      "edible": false,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "English Ivy",
+      "scientific_name": [
+        "Hedera helix"
+      ],
+      "family": "Araliaceae",
+      "cycle": "Perennial",
+      "watering": "Average",
+      "sunlight": [
+        "part_shade",
+        "full_sun"
+      ],
+      "indoor": true,
+      "care_level": "Easy",
+      "flowers": false,
+      "drought_tolerant": true,
+      "poisonous_to_pets": true,
+      "description": "A fast-growing trailing plant. Keep soil lightly moist and provide bright indirect light for best variegation. Toxic to cats and dogs; can also be invasive if planted outdoors in some regions.",
+      "id": 39,
+      "other_name": [],
+      "flowering_season": null,
+      "edible": false,
+      "poisonous_to_humans": false
+    },
+    {
+      "common_name": "Bird of Paradise",
+      "scientific_name": [
+        "Strelitzia reginae"
+      ],
+      "family": "Strelitziaceae",
+      "cycle": "Perennial",
+      "watering": "Average",
+      "sunlight": [
+        "full_sun",
+        "part_shade"
+      ],
+      "indoor": true,
+      "care_level": "Moderate",
+      "flowers": true,
+      "flowering_season": "Summer, needs maturity to bloom",
+      "drought_tolerant": true,
+      "poisonous_to_pets": true,
+      "description": "Needs bright light, ideally some direct sun, to grow well and eventually flower (can take years indoors). Water when the top 2 inches of soil are dry. Toxic to pets.",
+      "id": 40,
+      "other_name": [],
+      "edible": false,
+      "poisonous_to_humans": false
+    }
+  ]
+}
