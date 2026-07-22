@@ -20,8 +20,9 @@ PERENUAL_TOTAL_PAGES = 40  # unused while using the curated dataset
 
 # Retrieval tuning
 DEFAULT_TOP_K = 5
-SIMILARITY_THRESHOLD = 0.35  # cosine similarity (0-1); chunks below this are dropped
+# cosine similarity (0-1); chunks below this are dropped
+SIMILARITY_THRESHOLD = 0.35
 
 # Gemini
-GEMINI_MODEL = "gemini-3.5-flash"
+GEMINI_MODEL = "gemini-3.1-flash-lite"
 GEMINI_TEMPERATURE = 0.2

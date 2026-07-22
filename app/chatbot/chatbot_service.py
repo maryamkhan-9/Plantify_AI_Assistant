@@ -25,11 +25,15 @@ class ChatbotService:
     def ask(
         self,
         question: str,
+        plant: str | None = None,
         top_k: int = 5
     ) -> str:
 
         if not question.strip():
             raise ValueError("Question cannot be empty.")
+
+        if plant:
+            question = f"Regarding the plant {plant}: {question}"
 
         logger.info(f"Processing question: {question}")
 
