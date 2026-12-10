@@ -1,5 +1,7 @@
+import { API_URL } from "../services/api";
 import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
+
 
 import {
     ArrowLeft,
@@ -32,7 +34,7 @@ export default function PlantDetails() {
                 setError("");
 
                 const response = await fetch(
-                    `http://127.0.0.1:8000/api/plants/${id}`
+                    `${API_URL}/api/plants/${id}`
                 );
 
                 if (!response.ok) {

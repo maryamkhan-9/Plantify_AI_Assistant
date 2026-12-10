@@ -1,3 +1,4 @@
+import { API_URL } from "../services/api";
 import { useEffect, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import { Bot, Sparkles, Leaf } from "lucide-react";
@@ -29,7 +30,7 @@ export default function AIAssistant() {
             try {
 
                 const response = await fetch(
-                    `http://127.0.0.1:8000/api/plants/${plantId}`
+                    `${API_URL}/api/plants/${plantId}`
                 );
 
                 if (!response.ok) {
@@ -82,7 +83,7 @@ export default function AIAssistant() {
 
         try {
             const response = await fetch(
-                "http://127.0.0.1:8000/api/chat",
+                `${API_URL}/api/chat`,
                 {
                     method: "POST",
                     headers: {

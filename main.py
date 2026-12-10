@@ -4,6 +4,7 @@ from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 
+from app.llm.gemini_service import GeminiService, LLMUnavailableError
 from app.api.plant_routes import router as plant_router
 from app.chatbot.chatbot_service import ChatbotService
 from app.chunking.text_chunker import TextChunker
@@ -11,6 +12,7 @@ from app.config import (
     PLANTS_FILE,
     INDEX_FILE,
     CHUNKS_FILE,
+    settings,
 )
 from app.embeddings.embedding_generator import EmbeddingGenerator
 from app.llm.gemini_service import GeminiService
@@ -19,12 +21,12 @@ from app.processors.data_processor import DataProcessor
 from app.prompt.prompt_builder import PromptBuilder
 from app.retriever.retriever import Retriever
 from app.vectorstore.faiss_store import FAISSVectorStore
+from app.logging_config import setup_logging
 
 
-logging.basicConfig(level=logging.INFO)
+setup_logging()
 
 logger = logging.getLogger(__name__)
-
 
 # --------------------------------------------------
 # FastAPI Application
@@ -196,7 +198,8 @@ def root():
 def health_check():
 
     return {
-        "status": "healthy"
+        "status": "healthy",
+        "model": settings.gemini_model,
     }
 
 
@@ -229,6 +232,15 @@ def chat(request: ChatRequest):
     except HTTPException:
 
         raise
+
+    except LLMUnavailableError:
+
+        logger.error("All Gemini models unavailable.")
+
+        raise HTTPException(
+            status_code=503,
+            detail="The AI service is busy. Please try again in a moment.",
+        )
 
     except Exception as e:
 

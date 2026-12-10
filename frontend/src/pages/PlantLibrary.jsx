@@ -1,4 +1,6 @@
+import { API_URL } from "../services/api";
 import { useEffect, useState } from "react";
+
 
 import SearchBar from "../components/library/SearchBar";
 import FilterChips from "../components/library/FilterChips";
@@ -21,7 +23,7 @@ export default function PlantLibrary() {
                 setError("");
 
                 const response = await fetch(
-                    "http://127.0.0.1:8000/api/plants/"
+                    `${API_URL}/api/plants/`
                 );
 
                 if (!response.ok) {
