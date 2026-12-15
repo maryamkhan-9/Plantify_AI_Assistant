@@ -1,13 +1,15 @@
 # Environment
 .env
 
+# Virtual environment
+.venv/
 
 # Python cache
 __pycache__/
 *.pyc
 
-# Virtual environment
-.venv/
+.vscode/
+*.log
 
 # Vector database
 storage/
@@ -16,8 +18,7 @@ storage/
 data/processed/
 
 
-.vscode/
-*.log
+
 
 # Node
 node_modules/
