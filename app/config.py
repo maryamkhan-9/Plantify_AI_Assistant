@@ -29,6 +29,9 @@ class Settings(BaseSettings):
     def cors_origins(self) -> list[str]:
         return [o.strip() for o in self.allowed_origins.split(",") if o.strip()]
 
+    embedding_model: str = "gemini-embedding-001"
+    embedding_dimensions: int = 768
+
 
 settings = Settings()
 

@@ -14,12 +14,6 @@ __pycache__/
 # Vector database
 storage/
 
-# Generated vector database
-data/processed/
-
-
-
-
 # Node
 node_modules/
 frontend/node_modules/
