@@ -6,9 +6,9 @@ Plantify combines a curated plant knowledge base, semantic search, Retrieval-Aug
 
 ---
 
-## ✨ Features
+##  Features
 
-### 🌱 Plant Library
+###  Plant Library
 - Browse a curated collection of plants
 - Search plants by common name
 - Filter plants by:
@@ -17,7 +17,7 @@ Plantify combines a curated plant knowledge base, semantic search, Retrieval-Aug
   - Flowering plants
 - View detailed plant information
 
-### 📖 Plant Details
+###  Plant Details
 Each plant includes information such as:
 - Common name
 - Scientific name
@@ -32,7 +32,7 @@ Each plant includes information such as:
 - Pet toxicity
 - Plant description
 
-### 🤖 AI Plant Assistant
+###  AI Plant Assistant
 Ask questions about plants and receive AI-powered responses.
 
 Examples:
@@ -43,7 +43,7 @@ Examples:
 
 The assistant can maintain plant context when accessed directly from a plant's detail page.
 
-### 🧠 Retrieval-Augmented Generation (RAG)
+###  Retrieval-Augmented Generation (RAG)
 Plantify uses a RAG pipeline to provide answers grounded in the curated plant knowledge base.
 
 The pipeline includes:
@@ -58,10 +58,10 @@ The pipeline includes:
 8. Prompt Construction
 9. Gemini AI Response Generation
 
-### 🔍 Semantic Search
+###  Semantic Search
 User questions are converted into vector embeddings and matched against relevant plant information using FAISS similarity search.
 
-### 🎨 Modern User Interface
+###  Modern User Interface
 - Responsive React interface
 - Modern plant-focused design
 - Smooth animations
@@ -72,7 +72,7 @@ User questions are converted into vector embeddings and matched against relevant
 
 ---
 
-## 🏗️ System Architecture
+##  System Architecture
 
 ```text
                     ┌─────────────────────┐
@@ -134,7 +134,7 @@ User questions are converted into vector embeddings and matched against relevant
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Frontend
 - React
@@ -171,7 +171,7 @@ User questions are converted into vector embeddings and matched against relevant
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 Plantify_AI_assistant/
@@ -226,7 +226,7 @@ Plantify_AI_assistant/
 
 ---
 
-## ⚙️ How It Works
+##  How It Works
 
 ### 1. Knowledge Base
 Plantify uses a curated JSON dataset containing plant information and care requirements.
@@ -256,7 +256,7 @@ The prompt is sent to the Gemini model, which generates a natural-language respo
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -270,7 +270,7 @@ You will also need a Google Gemini API key.
 
 ---
 
-## 🔧 Backend Setup
+##  Backend Setup
 
 Clone the repository:
 
@@ -328,7 +328,7 @@ http://127.0.0.1:8000/docs
 
 ---
 
-## 💻 Frontend Setup
+##  Frontend Setup
 
 Open a new terminal and navigate to the frontend:
 
@@ -356,7 +356,7 @@ http://localhost:5173
 
 ---
 
-## 🔐 Environment Variables
+##  Environment Variables
 
 Never commit your API keys to GitHub.
 
@@ -370,7 +370,7 @@ Make sure `.env` is included in `.gitignore`.
 
 ---
 
-## 🔗 API Endpoints
+##  API Endpoints
 
 ### Health Check
 ```http
@@ -403,7 +403,7 @@ Example request:
 
 ---
 
-## 🧪 Example User Flow
+##  Example User Flow
 
 ```text
 User opens Plantify
@@ -428,7 +428,7 @@ Gemini generates an answer
 
 ---
 
-## 🎯 Future Improvements
+##  Future Improvements
 
 - 📍 Location-based recommendations for Karachi
 - 🌤️ Weather and environmental condition integration
@@ -442,7 +442,7 @@ Gemini generates an answer
 
 ---
 
-## 📌 Project Status
+##  Project Status
 
 **Current Status: Active Development**
 
@@ -463,7 +463,7 @@ Plantify currently includes:
 
 ---
 
-## 👩‍💻 Author
+## Author
 
 **Maryam Afzal**
 
@@ -473,6 +473,6 @@ GitHub: [(https://github.com/maryamkhan-9)]
 
 ---
 
-## ⭐ Support
+##  Support
 
 If you find this project interesting, consider giving the repository a ⭐ on GitHub!
