@@ -1,0 +1,10 @@
+frontend
+.git
+.venv
+.env
+tests
+build_curated_dataset.py
+app/data_collector.py
+Dockerfile
+docker-compose.yml
+*.md

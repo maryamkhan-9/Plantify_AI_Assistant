@@ -4,6 +4,12 @@ from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 
+import time
+from collections import defaultdict, deque
+
+from fastapi import Request
+from pydantic import Field
+
 from app.llm.gemini_service import GeminiService, LLMUnavailableError
 from app.api.plant_routes import router as plant_router
 from app.chatbot.chatbot_service import ChatbotService
@@ -15,7 +21,6 @@ from app.config import (
     settings,
 )
 from app.embeddings.embedding_generator import EmbeddingGenerator
-from app.llm.gemini_service import GeminiService
 from app.loaders.json_loader import JSONLoader
 from app.processors.data_processor import DataProcessor
 from app.prompt.prompt_builder import PromptBuilder
@@ -45,10 +50,8 @@ app.include_router(plant_router)
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:5173",
-    ],
-    allow_credentials=True,
+    allow_origins=settings.cors_origins,   # set ALLOWED_ORIGINS in .env / host
+    allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],
 )
@@ -59,12 +62,41 @@ app.add_middleware(
 # --------------------------------------------------
 
 class ChatRequest(BaseModel):
-    question: str
-    plant: str | None = None
+    question: str = Field(max_length=500)
+    plant: str | None = Field(default=None, max_length=100)
 
 
 class ChatResponse(BaseModel):
     answer: str
+
+
+# --------------------------------------------------
+# Rate limiting (protects the free Gemini quota)
+# Simple in-memory limiter. On Vercel each warm server instance keeps its own
+# count, so this is a soft limit (good enough for a demo).
+# --------------------------------------------------
+
+RATE_LIMIT = 10          # requests ...
+RATE_WINDOW = 60         # ... per this many seconds, per IP
+_hits: dict[str, deque] = defaultdict(deque)
+
+
+def check_rate_limit(request: Request) -> None:
+    # Behind Render/Vercel proxies the real IP is in X-Forwarded-For
+    forwarded = request.headers.get("x-forwarded-for", "")
+    ip = forwarded.split(",")[0].strip() or (
+        request.client.host if request.client else "unknown"
+    )
+    now = time.monotonic()
+    hits = _hits[ip]
+    while hits and now - hits[0] > RATE_WINDOW:
+        hits.popleft()
+    if len(hits) >= RATE_LIMIT:
+        raise HTTPException(
+            status_code=429,
+            detail="Too many questions. Please wait a minute and try again.",
+        )
+    hits.append(now)
 
 
 # --------------------------------------------------
@@ -207,7 +239,9 @@ def health_check():
     "/api/chat",
     response_model=ChatResponse,
 )
-def chat(request: ChatRequest):
+def chat(request: ChatRequest, http_request: Request):
+
+    check_rate_limit(http_request)
 
     try:
 

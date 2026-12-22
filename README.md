@@ -152,8 +152,7 @@ User questions are converted into vector embeddings and matched against relevant
 
 ### AI / Machine Learning
 - Google Gemini API
-- Sentence Transformers
-- BAAI BGE Small English v1.5
+- Gemini Embeddings (gemini-embedding-001)
 - Vector Embeddings
 - Retrieval-Augmented Generation (RAG)
 
@@ -207,7 +206,10 @@ Plantify_AI_assistant/
 │   ├── vectorstore/
 │   │   └── faiss_store.py
 │   │
-│   └── plant.json
+│   └── ...
+├── data/
+│   ├── raw/plant_profiles/plants.json   # knowledge base
+│   └── processed/                      # prebuilt FAISS index + chunks
 │
 ├── frontend/
 │   ├── src/
@@ -270,7 +272,11 @@ You will also need a Google Gemini API key.
 
 ---
 
-##  Backend Setup
+> 🚀 **Want to put it online for free?** Follow [DEPLOY.md](DEPLOY.md).
+
+---
+
+## Backend Setup
 
 Clone the repository:
 
@@ -281,7 +287,7 @@ git clone https://github.com/maryamkhan-9/Plantify_AI_Assistant.git
 Navigate to the project:
 
 ```bash
-cd Plantify_AI_assistant
+cd Plantify_AI_Assistant
 ```
 
 Create a virtual environment:
@@ -306,6 +312,7 @@ Create a `.env` file:
 
 ```env
 GEMINI_API_KEY=your_api_key_here
+ALLOWED_ORIGINS=http://localhost:5173
 ```
 
 Start the FastAPI server:

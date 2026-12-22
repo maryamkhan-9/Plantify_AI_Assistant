@@ -1,13 +1,11 @@
 import { motion } from "framer-motion";
 import { ArrowRight, Bot } from "lucide-react";
-import { useNavigate } from "react-router-dom";
 import { Link } from "react-router-dom";
 
 import Button from "../common/Button";
 
 export default function HeroContent() {
 
-    const navigate = useNavigate();
 
     return (
         <motion.div

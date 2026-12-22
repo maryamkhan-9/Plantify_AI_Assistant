@@ -21,3 +21,6 @@ frontend/dist/
 
 # Build
 dist/
+# Frontend env
+frontend/.env
+frontend/.env.local

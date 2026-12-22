@@ -1,4 +1,5 @@
 import json
+from functools import lru_cache
 from fastapi import APIRouter, HTTPException
 
 from app.config import PLANTS_FILE
@@ -9,6 +10,7 @@ router = APIRouter(
 )
 
 
+@lru_cache(maxsize=1)
 def load_plants():
     with open(
         PLANTS_FILE,

@@ -1,5 +1,4 @@
 import { Bot, CheckCircle } from "lucide-react";
-import Button from "../common/Button";
 import ChatPreview from "./ChatPreview";
 import { Link } from "react-router-dom";
 

@@ -64,7 +64,7 @@ export default function PlantLibrary() {
         const matchesSearch =
             plantName.includes(searchTerm);
 
-        let matchesFilter = true;
+        let matchesFilter;
 
         switch (filter) {
 
